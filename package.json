@@ -1,43 +1,37 @@
 {
-  "name": "hack4impact-chapter-website-template",
-  "author": "Hack4Impact",
+  "name": "chapter-website",
+  "type": "module",
+  "version": "0.0.1",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
-    "export": "next build && next export",
-    "format": "prettier --write \"**/*.{js,jsx,css}\"",
-    "format:check": "prettier --check \"**/*.{js,jsx,css}\"",
-    "lint": "eslint \"./**/*.{js,jsx}\"",
-    "lint:fix": "eslint --fix \"./**/*.{js,jsx}\""
-  },
-  "engines": {
-    "node": "14.17.5",
-    "npm": "8.18.0"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "lint": "eslint . --cache",
+    "lint:fix": "eslint . --fix --cache",
+    "knip": "knip"
   },
   "dependencies": {
-    "next": "^10.0.4",
-    "next-page-transitions": "^1.0.0-alpha.4",
-    "react": "^16.6.3",
-    "react-dom": "^16.6.3",
-    "react-ga": "^3.1.2",
-    "react-spring": "^8.0.27",
-    "react-toastify": "^6.0.8",
-    "react-vertical-timeline-component": "^3.0.2",
-    "reactstrap": "^8.5.1",
-    "sass": "^1.90.0",
-    "sass-loader": "^13.2.0",
-    "styled-jsx": "^4.0.1",
-    "yarn": "^1.16.0"
+    "@tailwindcss/vite": "^4.1.18",
+    "astro": "^5.16.15",
+    "tailwindcss": "^4.1.18",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@contentful/rich-text-html-renderer": "^14.1.2",
-    "@hack4impact-uiuc/eslint-plugin": "2.0.3",
-    "babel-plugin-inline-react-svg": "^1.1.2",
-    "eslint": "^7.6.0",
-    "eslint-config-prettier": "^6.12.0",
-    "eslint-plugin-prettier": "^3.3.1",
-    "prettier": "^2.1.2",
-    "styled-jsx-plugin-sass": "^1.0.0"
+    "@eslint/js": "^9.39.2",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-astro": "^1.5.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "eslint-plugin-unicorn": "^62.0.0",
+    "knip": "^5.82.1",
+    "prettier": "^3.8.1",
+    "prettier-plugin-astro": "^0.14.1",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.53.1"
   }
 }
